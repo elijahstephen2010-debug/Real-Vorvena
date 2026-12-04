@@ -17,7 +17,8 @@ node_modules/
 *.zip
 *.rar
 *.mp4
-!assets/hi.mp4
+*.mp4
+!assets/*.mp4
 
 # Editor and system files
 .vscode/

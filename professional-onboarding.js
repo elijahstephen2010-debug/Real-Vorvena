@@ -117,83 +117,14 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   // ASSESSMENT QUESTIONS
-  const questionBank = [
-    {
-      question: "Which language is primarily used to add interactivity to web pages?",
-      options: ["HTML", "CSS", "JavaScript", "SQL"],
-      answer: 2
-    },
-    {
-      question: "What does API stand for?",
-      options: [
-        "Application Programming Interface",
-        "Advanced Program Internet",
-        "Applied Program Integration",
-        "Application Process Information"
-      ],
-      answer: 0
-    },
-    {
-      question: "Which of these is used to store structured data?",
-      options: ["Database", "Browser", "Monitor", "Keyboard"],
-      answer: 0
-    },
-    {
-      question: "What does HTML mainly define?",
-      options: ["Website structure", "Database security", "Server hardware", "Network speed"],
-      answer: 0
-    },
-    {
-      question: "Which of these is a version control system?",
-      options: ["Git", "Figma", "Chrome", "Photoshop"],
-      answer: 0
-    },
-    {
-      question: "What does CSS control?",
-      options: [
-        "Website presentation and styling",
-        "Database records",
-        "Server memory",
-        "Email delivery"
-      ],
-      answer: 0
-    },
-    {
-      question: "What is responsive design?",
-      options: [
-        "A design that adapts to different screen sizes",
-        "A design that only works on desktops",
-        "A type of database",
-        "A programming language"
-      ],
-      answer: 0
-    },
-    {
-      question: "What is debugging?",
-      options: [
-        "Finding and fixing errors",
-        "Creating a logo",
-        "Uploading a website",
-        "Writing a document"
-      ],
-      answer: 0
-    },
-    {
-      question: "What does UX stand for?",
-      options: ["User Experience", "Universal Extension", "User Execution", "Unified Exchange"],
-      answer: 0
-    },
-    {
-      question: "What is the main purpose of testing software?",
-      options: [
-        "To identify problems and check expected behaviour",
-        "To change the computer screen",
-        "To increase file size",
-        "To remove the internet"
-      ],
-      answer: 0
-    }
-  ];
+  // Built per role from skillproof-bank.js: shared core + the role's group questions.
+  let questionBank = [];
+
+  function buildQuestionBank() {
+    const option = $("role").selectedOptions[0];
+    const groupLabel = option && option.parentElement ? option.parentElement.label : "";
+    questionBank = SkillProofBank.build($("role").value, groupLabel);
+  }
 
   function startAssessment() {
     if (!$("role").value) {
@@ -201,6 +132,7 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
+    buildQuestionBank();
     currentQuestion = 0;
     assessmentAnswers = {};
 
@@ -212,6 +144,16 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   $("startAssessment").addEventListener("click", startAssessment);
+
+  // If the role changes after passing, the old result no longer applies to the new role.
+  $("role").addEventListener("change", () => {
+    assessmentCompleted = false;
+    assessmentPassed = false;
+    assessmentAnswers = {};
+    $("assessmentArea").hidden = true;
+    $("assessmentResult").hidden = true;
+    $("assessmentIntro").hidden = false;
+  });
 
   function renderQuestion() {
     const question = questionBank[currentQuestion];
