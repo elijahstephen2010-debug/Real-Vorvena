@@ -2740,3 +2740,28 @@ html.vorvena-intro-seen .intro-screen {
 @media (prefers-reduced-motion: reduce) {
   .tc-card, .tc-card::before, .tc-go, .tc-all i { transition: none; }
 }
+
+/* WAITLIST BANNER */
+.waitlist-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 10px 16px;
+  background: #2868c2;
+  color: #fff;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.waitlist-banner a {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.waitlist-banner a:hover {
+  opacity: 0.85;
+}
