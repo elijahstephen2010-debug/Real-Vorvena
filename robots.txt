@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
-Disallow: /login.html
+Disallow: /login
+Disallow: /signup
+Disallow: /client-signup
+Disallow: /professional-signup
 
 Sitemap: https://www.myvorvena.com/sitemap.xml
