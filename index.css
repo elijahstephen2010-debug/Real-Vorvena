@@ -2764,4 +2764,4 @@ html.vorvena-intro-seen .intro-screen {
 
 .waitlist-banner a:hover {
   opacity: 0.85;
-}
+}.cta-box .btn { margin: 6px; }
