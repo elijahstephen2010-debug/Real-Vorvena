@@ -4,72 +4,110 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Join as a Professional | Get Global Tech Clients on VORVENA</title>
-<meta name="description" content="Build a profile that proves your skills, receive offers from clients worldwide and get paid securely.">
-  <link rel="stylesheet" href="professional-signup.css">
+  <meta name="description"
+    content="Create your VORVENA client account and connect with talented tech professionals worldwide.">
+  <title>Join as a Client | Hire Tech Talent on VORVENA</title>
+  <meta name="description"
+    content="Create a client account to post offers, hire verified professionals and track projects in one workspace.">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y7T2C43RS8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-Y7T2C43RS8');
+  </script>
 
+  <link rel="stylesheet" href="client-signup.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
     rel="stylesheet">
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.3.1/build/css/intlTelInput.css">
+
   <link rel="stylesheet" href="vorvena-loader.css">
+
   <script src="vorvena-auth.js"></script>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y7T2C43RS8"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-Y7T2C43RS8');
-</script>
+  <style>
+    .google-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      min-height: 48px;
+      margin-bottom: 20px;
+      padding: 10px 16px;
+      background: #fff;
+      color: #1f1f1f;
+      border: 1px solid #747775;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 500;
+      font-family: Arial, sans-serif;
+      cursor: pointer;
+    }
+
+    .google-btn:hover {
+      background: #f7f8f8;
+    }
+
+    .google-btn:focus-visible {
+      outline: 3px solid #4285f4;
+      outline-offset: 2px;
+    }
+
+    .google-btn img {
+      width: 18px;
+      height: 18px;
+    }
+  </style>
 </head>
 
 <body>
+
   <main class="signup-container">
 
+    <!-- LEFT PANEL -->
     <section class="signup-info">
-      <div class="left-top">
-        <a href="index.html" class="brand">
-          <img src="./assets/white.png" alt="VORVENA" class="brand-logo">
-        </a>
-      </div>
 
+      <!-- BRAND LOGO -->
+      <a href="index.html" class="brand" aria-label="VORVENA Home">
+
+        <span class="brand-logo-space">
+          <img src="./assets/white.png" alt="VORVENA Logo">
+        </span>
+
+      </a>
+
+      <!-- INFORMATION CONTENT -->
       <div class="info-content">
-        <span class="eyebrow">WELCOME, PROFESSIONAL</span>
-        <h1>Your skills deserve better opportunities.</h1>
 
-        <p class="intro-text">
-          Showcase your expertise, connect with clients worldwide
-          and grow your professional career with VORVENA.
+        <span class="eyebrow">WELCOME TO VORVENA</span>
+
+        <h1>
+          Find the right talent. Build something great.
+        </h1>
+
+        <p>
+          Connect with skilled tech professionals from around
+          the world and bring your ideas to life.
         </p>
 
         <div class="benefits">
-          <div class="benefit">
-            <span class="benefit-icon">✓</span>
-            <div>
-              <h3>Showcase Your Skills</h3>
-              <p>Build a professional profile that highlights your expertise.</p>
-            </div>
-          </div>
 
           <div class="benefit">
             <span class="benefit-icon">✓</span>
             <div>
-              <h3>Find Global Opportunities</h3>
-              <p>Connect with clients looking for your technical skills.</p>
-            </div>
-          </div>
-
-          <div class="benefit">
-            <span class="benefit-icon">✓</span>
-            <div>
-              <h3>Get Verified</h3>
-              <p>Complete SkillProof and identity verification to build trust.</p>
+              <h3>Global Talent</h3>
+              <p>
+                Discover professionals from different countries.
+              </p>
             </div>
           </div>
 
@@ -77,115 +115,210 @@
             <span class="benefit-icon">✓</span>
             <div>
               <h3>Secure Payments</h3>
-              <p>Receive payments through VORVENA's payment process.</p>
+              <p>
+                Make payments through a protected platform process.
+              </p>
             </div>
           </div>
+
+          <div class="benefit">
+            <span class="benefit-icon">✓</span>
+            <div>
+              <h3>Work With Confidence</h3>
+              <p>
+                Manage your projects in one place.
+              </p>
+            </div>
+          </div>
+
         </div>
+
       </div>
 
+      <!-- LEFT PANEL FOOTER -->
       <p class="panel-footer">
         © <span id="year"></span> VORVENA. All rights reserved.
       </p>
+
     </section>
 
+    <!-- RIGHT PANEL -->
     <section class="signup-form-section">
+
       <div class="form-wrapper">
 
+        <!-- MOBILE LOGO -->
         <div class="mobile-brand">
-          <a href="index.html" class="brand">VORVENA</a>
+
+          <a href="index.html" class="brand" aria-label="VORVENA Home">
+
+            <span class="brand-logo-space">
+              <img src="./assets/vorvena_logo_transparent (1).png" alt="VORVENA Logo">
+            </span>
+
+          </a>
+
         </div>
 
+        <!-- FORM HEADING -->
         <div class="form-heading">
-          <span class="form-label">PROFESSIONAL ACCOUNT</span>
-          <h2>Create your account</h2>
-          <p>Start your journey as a VORVENA professional.</p>
-        </div>
 
-        <form id="professionalSignupForm">
+          <span class="form-label">CLIENT ACCOUNT</span>
+
+          <h2>Create your account</h2>
+
+          <p>
+            Enter your details to get started with VORVENA.
+          </p>
+
+        </div>
+        <button type="button" class="google-btn" data-role="client">
+          <img src="https://developers.google.com/identity/images/g-logo.png" alt="">
+          Continue with Google
+        </button>
+        <!-- SIGNUP FORM -->
+        <form id="clientSignupForm">
 
           <div class="form-group">
+
             <label for="fullName">Full Name</label>
+
             <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" autocomplete="name"
               required>
+
           </div>
 
           <div class="form-group">
+
             <label for="email">Email Address</label>
+
             <input type="email" id="email" name="email" placeholder="example@email.com" autocomplete="email" required>
+
           </div>
 
           <div class="form-group">
+
             <label for="country">Country</label>
-            <input type="text" id="country" name="country" placeholder="Select your country using the phone selector"
-              readonly required>
+
+            <input type="text" id="country" name="country" placeholder="Select your country below" readonly required>
+
             <small class="field-hint">
-              Choose your country in the phone number selector below.
+              Select your country from the phone number selector.
             </small>
+
           </div>
 
           <div class="form-group">
+
             <label for="phone">Phone Number</label>
-            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" autocomplete="tel" required>
+
+            <input type="tel" id="phone" name="phone" placeholder="Enter your national phone number"
+              autocomplete="tel-national" required>
+
+            <small class="field-hint">
+              The country code is added automatically. Do not enter it again.
+            </small>
+
           </div>
 
           <div class="form-group">
+
             <label for="region">State / Province / Region</label>
+
             <input type="text" id="region" name="region" placeholder="Enter your state or region"
               autocomplete="address-level1" required>
+
           </div>
 
           <div class="form-group">
+
             <label for="city">City</label>
+
             <input type="text" id="city" name="city" placeholder="Enter your city" autocomplete="address-level2"
               required>
+
           </div>
 
           <div class="form-group">
+
             <label for="password">Password</label>
+
             <input type="password" id="password" name="password" placeholder="Create a strong password"
               autocomplete="new-password" minlength="8" required>
+
           </div>
 
           <div class="form-group">
+
             <label for="confirmPassword">Confirm Password</label>
+
             <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password"
               autocomplete="new-password" minlength="8" required>
+
           </div>
 
+          <!-- TERMS AND PRIVACY -->
           <div class="terms-group">
+
             <input type="checkbox" id="terms" name="terms" required>
+
             <label for="terms">
+
               I agree to the
-              <a href="terms-of-service.html">Terms of Service</a>
+
+              <a href="terms-of-service.html">
+                Terms of Service
+              </a>
+
               and
-              <a href="privacy-policy.html">Privacy Policy</a>.
+
+              <a href="privacy-policy.html">
+                Privacy Policy
+              </a>.
+
             </label>
+
           </div>
 
+          <!-- SUBMIT -->
           <button type="submit" class="submit-btn">
-            Create Professional Account
+
+            Create Client Account
+
             <span>→</span>
+
           </button>
+
         </form>
 
+        <!-- LOGIN LINK -->
         <p class="login-text">
+
           Already have an account?
+
           <a href="login.html">Log in</a>
+
         </p>
 
+        <!-- HOMEPAGE LINK -->
         <a href="index.html" class="back-home">
           ← Back to homepage
         </a>
+
       </div>
+
     </section>
+
   </main>
 
+  <!-- INTERNATIONAL PHONE INPUT -->
   <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.3.1/build/js/intlTelInputWithUtils.min.js"></script>
 
+  <!-- CLIENT SIGNUP FUNCTIONALITY -->
   <script>
     document.addEventListener("DOMContentLoaded", () => {
 
-      const form = document.getElementById("professionalSignupForm");
+      const form = document.getElementById("clientSignupForm");
 
       const fullNameInput = document.getElementById("fullName");
       const emailInput = document.getElementById("email");
@@ -203,11 +336,12 @@
         yearElement.textContent = new Date().getFullYear();
       }
 
-      if (!window.intlTelInput) {
-        alert("Phone number service could not load. Please refresh the page.");
+      if (!form || !phoneInput || !window.intlTelInput) {
+        alert("Signup service could not load. Please refresh the page.");
         return;
       }
 
+      // INTERNATIONAL PHONE INITIALIZATION
       const iti = window.intlTelInput(phoneInput, {
         initialCountry: "ng",
         separateDialCode: true,
@@ -216,19 +350,23 @@
         countryOrder: ["ng", "us", "gb", "ca"]
       });
 
+      // UPDATE COUNTRY
       function updateCountry() {
         const selectedCountry = iti.getSelectedCountryData();
-        countryInput.value = selectedCountry.name || "";
+        countryInput.value = (selectedCountry && selectedCountry.name) || "";
       }
 
       updateCountry();
+
       phoneInput.addEventListener("countrychange", updateCountry);
 
+      // PHONE INPUT
       phoneInput.addEventListener("input", () => {
         phoneInput.value = phoneInput.value.replace(/\D/g, "");
         phoneInput.setCustomValidity("");
       });
 
+      // EMAIL VALIDATION
       function validateEmail() {
         const email = emailInput.value.trim();
         const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -242,6 +380,7 @@
         return true;
       }
 
+      // PHONE VALIDATION
       async function validatePhoneNumber() {
         await iti.promise;
 
@@ -260,7 +399,7 @@
           return false;
         }
 
-        if (!selectedCountry.iso2 || !selectedCountry.dialCode) {
+        if (!selectedCountry || !selectedCountry.iso2 || !selectedCountry.dialCode) {
           alert("Please select your country.");
           phoneInput.focus();
           return false;
@@ -275,6 +414,7 @@
         return true;
       }
 
+      // GET INTERNATIONAL PHONE NUMBER
       async function getInternationalPhone() {
         await iti.promise;
 
@@ -287,6 +427,7 @@
         return null;
       }
 
+      // CLIENT SIGNUP
       form.addEventListener("submit", async (event) => {
 
         event.preventDefault();
@@ -305,6 +446,7 @@
         }
 
         if (!validateEmail()) return;
+
         if (!(await validatePhoneNumber())) return;
 
         if (!region) {
@@ -347,6 +489,7 @@
             return;
           }
 
+          // CREATE THE ACCOUNT (role, phone and a hashed password)
           const registration = await VorvenaAuth.register({
             fullName,
             email,
@@ -354,7 +497,7 @@
             country: iti.getSelectedCountryData().name || "",
             region,
             city,
-            role: "professional",
+            role: "client",
             password
           });
 
@@ -365,6 +508,7 @@
             return;
           }
 
+          // SAVE CLIENT DETAILS
           sessionStorage.setItem("vorvenaFullName", fullName);
           sessionStorage.setItem("vorvenaEmail", email);
           sessionStorage.setItem("vorvenaPhone", internationalPhone);
@@ -376,21 +520,26 @@
 
           sessionStorage.setItem("vorvenaRegion", region);
           sessionStorage.setItem("vorvenaCity", city);
-          sessionStorage.setItem("vorvenaAccountType", "professional");
+          sessionStorage.setItem("vorvenaAccountType", "client");
 
+          // PROCEED TO VERIFICATION
           window.location.href = "verification.html";
 
         } catch (error) {
 
           console.error("Phone processing error:", error);
+
           alert("We could not process your phone number. Please try again.");
 
         }
+
       });
+
     });
   </script>
-
+  <!-- VORVENA LOADER -->
   <script src="vorvena-loader.js" defer></script>
+
 </body>
 
 </html>
