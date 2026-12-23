@@ -27,3 +27,8 @@
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+[[redirects]]
+  from = "https://YOUR-SITE.netlify.app/*"
+  to = "https://www.myvorvena.com/:splat"
+  status = 301
+  force = true
