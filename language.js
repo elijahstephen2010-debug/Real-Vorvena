@@ -896,7 +896,8 @@
   try { saved = localStorage.getItem('vorvenaLang') || 'en'; } catch (e) {}
 
   var menu = document.getElementById('navLinks');
-  {
+  // The menu shows on the landing page only; other pages follow the saved choice.
+  if (/\/(index(\.html)?)?$/.test(location.pathname)) {
     var select = document.createElement('select');
     select.setAttribute('aria-label', 'Language / Langue');
     select.style.cssText = 'padding:8px;border:1px solid #ccd3e0;border-radius:8px;background:#fff;color:#082b68;font:inherit;cursor:pointer';
