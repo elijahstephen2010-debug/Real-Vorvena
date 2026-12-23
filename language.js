@@ -867,21 +867,149 @@
 "Submit support request":"Envoyer la demande",
 "Thoughtful support. Better work, together.":"Une assistance attentive. Mieux travailler, ensemble.",
 "Briefly describe the issue":"Décrivez brièvement le problème",
-"Explain what happened and what you need help with...":"Expliquez ce qui s’est passé et ce dont vous avez besoin..."
+"Explain what happened and what you need help with...":"Expliquez ce qui s’est passé et ce dont vous avez besoin...",
+"Client login required.":"Connexion client requise.",
+"Client profile picture":"Photo de profil du client",
+"Awaiting response":"En attente de réponse",
+"This is a demo offer. Real payments require a confirmed offer.":"Ceci est une offre de démonstration. Un vrai paiement exige une offre confirmée.",
+"This offer has an invalid budget.":"Le budget de cette offre n’est pas valide.",
+"Paystack checkout is not connected yet. No payment has been made.":"Le paiement Paystack n’est pas encore connecté. Aucun paiement n’a été effectué.",
+"No offers yet. Explore professionals to get started.":"Aucune offre pour l’instant. Découvrez les professionnels pour commencer.",
+"Open Workspace":"Ouvrir l’espace",
+"Proceed to Payment":"Passer au paiement",
+"Entry level":"Niveau débutant",
+"New professional on VORVENA.":"Nouveau professionnel sur VORVENA.",
+"All roles":"Tous les rôles",
+"New on VORVENA":"Nouveau sur VORVENA",
+"No reviews yet":"Pas encore d’avis",
+"No professionals have joined VORVENA yet. Please check back soon.":"Aucun professionnel n’a encore rejoint VORVENA. Revenez bientôt.",
+"No professionals match your search.":"Aucun professionnel ne correspond à votre recherche.",
+"Please select a professional first.":"Veuillez d’abord choisir un professionnel.",
+"This professional is not available to receive offers right now.":"Ce professionnel ne peut pas recevoir d’offres pour le moment.",
+"Enter a project title.":"Saisissez un titre de projet.",
+"Enter a valid budget.":"Saisissez un budget valide.",
+"Select a project deadline.":"Choisissez une échéance.",
+"Offer sent successfully.":"Offre envoyée.",
+"Could not send offer. Please try again.":"Impossible d’envoyer l’offre. Réessayez.",
+"Just now":"À l’instant",
+"The professional":"Le professionnel",
+"Hiring offer sent":"Offre d’embauche envoyée",
+"Your offer to":"Votre offre à",
+"Offer accepted":"Offre acceptée",
+"Offer declined":"Offre refusée",
+"No notifications yet. Updates about your hiring offers will appear here.":"Aucune notification. Les actualités de vos offres apparaîtront ici.",
+"Please select a JPG, PNG or WebP image.":"Choisissez une image JPG, PNG ou WebP.",
+"Image must not exceed 2MB.":"L’image ne doit pas dépasser 2 Mo.",
+"New profile picture":"Nouvelle photo de profil",
+"Could not read this image.":"Impossible de lire cette image.",
+"Please enter your name.":"Saisissez votre nom.",
+"Your profile has been updated successfully.":"Votre profil a été mis à jour.",
+"Could not save changes. Try a smaller image.":"Enregistrement impossible. Essayez une image plus petite.",
+"Are you sure you want to log out?":"Voulez-vous vraiment vous déconnecter ?",
+"Professional login required.":"Connexion professionnelle requise.",
+"Could not save your profile. Please try again.":"Impossible d’enregistrer votre profil. Réessayez.",
+"Professional profile picture":"Photo de profil du professionnel",
+"Please select a valid image.":"Choisissez une image valide.",
+"Please select an image smaller than 2MB.":"Choisissez une image de moins de 2 Mo.",
+"Profile picture updated.":"Photo de profil mise à jour.",
+"Image could not be saved. Try a smaller image.":"Impossible d’enregistrer l’image. Essayez-en une plus petite.",
+"Your professional profile has been updated.":"Votre profil professionnel a été mis à jour.",
+"Could not load shared offers:":"Impossible de charger les offres partagées :",
+"Could not load local offers:":"Impossible de charger les offres locales :",
+"Invalid shared offers data.":"Données d’offres partagées non valides.",
+"Could not save offers:":"Impossible d’enregistrer les offres :",
+"Could not save offer changes.":"Impossible d’enregistrer les changements.",
+"Untitled Project":"Projet sans titre",
+"No project description provided.":"Aucune description du projet.",
+"Not specified":"Non précisé",
+"Accept Offer":"Accepter l’offre",
+"Offer status:":"Statut de l’offre :",
+"Awaiting Client Payment":"En attente du paiement du client",
+"The client must complete payment before this project becomes active. Your project workspace is currently locked.":"Le client doit payer avant l’activation du projet. Votre espace projet est verrouillé.",
+"Payment Confirmed":"Paiement confirmé",
+"The client's payment is confirmed. Your project workspace is open.":"Le paiement du client est confirmé. Votre espace projet est ouvert.",
+"No hiring offers yet.":"Aucune offre d’embauche pour l’instant.",
+"No active projects yet. Accepted offers will appear here after the client's payment is confirmed.":"Aucun projet actif. Les offres acceptées apparaîtront après confirmation du paiement.",
+"This offer has been accepted. The project is not active yet.":"Cette offre a été acceptée. Le projet n’est pas encore actif.",
+"Workspace Locked":"Espace verrouillé",
+"Waiting for verified client payment. You cannot access project work until payment is confirmed.":"En attente du paiement vérifié. L’accès au travail du projet est bloqué jusqu’à sa confirmation.",
+"Payment confirmed. This project is active.":"Paiement confirmé. Ce projet est actif.",
+"Workspace Open":"Espace ouvert",
+"The client's payment is verified. You can now work in the project workspace.":"Le paiement du client est vérifié. Vous pouvez travailler dans l’espace projet.",
+"Open Project Workspace":"Ouvrir l’espace projet",
+"Offer accepted. The client has been notified.":"Offre acceptée. Le client a été informé.",
+"Offer declined. The client has been notified.":"Offre refusée. Le client a été informé.",
+"A client":"Un client",
+"You've been hired!":"Vous avez été recruté !",
+"New hire request! A client wants to hire you.":"Nouvelle demande : un client veut vous recruter.",
+"No hiring alerts yet. You'll be notified here as soon as a client hires you.":"Aucune alerte. Vous serez averti dès qu’un client vous recrute.",
+"New notification":"Nouvelle notification",
+"View offer":"Voir l’offre",
+"Enter your current PIN":"Saisissez votre PIN actuel",
+"Enter your Security PIN":"Saisissez votre PIN de sécurité",
+"Enter your 6-digit Security PIN to continue.":"Saisissez votre PIN à 6 chiffres pour continuer.",
+"Reset your PIN":"Réinitialisez votre PIN",
+"Create your Security PIN":"Créez votre PIN de sécurité",
+"Choose a new PIN":"Choisissez un nouveau PIN",
+"Before you continue, create a 6-digit PIN. You'll use it to confirm changes to your email, phone number, password and payout details.":"Créez d’abord un PIN à 6 chiffres. Il confirmera les changements d’e-mail, de téléphone, de mot de passe et de paiement.",
+"Choose a new 6-digit PIN.":"Choisissez un nouveau PIN à 6 chiffres.",
+"Create PIN":"Créer le PIN",
+"Save new PIN":"Enregistrer le nouveau PIN",
+"Could not send the code. Please try again.":"Impossible d’envoyer le code. Réessayez.",
+"Enter your 6-digit PIN.":"Saisissez votre PIN à 6 chiffres.",
+"Enter the full 6-digit code.":"Saisissez les 6 chiffres du code.",
+"Incorrect code. Please try again.":"Code incorrect. Réessayez.",
+"Your PIN must be 6 digits.":"Le PIN doit comporter 6 chiffres.",
+"The PINs do not match.":"Les PIN ne correspondent pas.",
+"Could not save your PIN. Please try again.":"Impossible d’enregistrer le PIN. Réessayez.",
+"Security PIN created.":"PIN de sécurité créé.",
+"Your Security PIN has been updated.":"Votre PIN de sécurité a été mis à jour.",
+"Your PIN is set. It protects changes to your email, phone, password and payout details.":"Votre PIN est défini. Il protège vos changements d’e-mail, téléphone, mot de passe et paiement.",
+"Not set yet.":"Pas encore défini.",
+"Enter a valid email address.":"Saisissez une adresse e-mail valide.",
+"Enter a valid phone number.":"Saisissez un numéro valide.",
+"Password must be at least 8 characters.":"Le mot de passe doit comporter au moins 8 caractères.",
+"Passwords do not match.":"Les mots de passe ne correspondent pas.",
+"Could not save your changes. Please try again.":"Impossible d’enregistrer les changements. Réessayez.",
+"This email is already used by another account.":"Cet e-mail est déjà utilisé par un autre compte.",
+"Could not update your email. Please try again.":"Impossible de modifier l’e-mail. Réessayez.",
+"Could not update your phone number. Please try again.":"Impossible de modifier le numéro. Réessayez.",
+"Settings updated successfully.":"Paramètres mis à jour.",
+"No changes to save.":"Aucun changement à enregistrer.",
+"ACCOUNT HOLDER":"TITULAIRE DU COMPTE",
+"No payout details yet. Add your bank account so you can be paid when a project is completed.":"Aucune coordonnée de paiement. Ajoutez votre compte bancaire pour être payé à la fin d’un projet.",
+"Update payout details":"Modifier les coordonnées de paiement",
+"Checking account…":"Vérification du compte…",
+"We could not find this account. Check the bank and number.":"Compte introuvable. Vérifiez la banque et le numéro.",
+"This account name does not match your profile name. Use an account in your own name.":"Le nom du compte ne correspond pas à votre profil. Utilisez un compte à votre nom.",
+"Could not save your payout details. Please try again.":"Impossible d’enregistrer les coordonnées. Réessayez.",
+"Payout details saved.":"Coordonnées de paiement enregistrées.",
+"Add your payout details first.":"Ajoutez d’abord vos coordonnées de paiement.",
+"You have no available balance yet. Earnings appear here after a client approves your work.":"Aucun solde disponible. Les revenus apparaissent après validation de votre travail par le client.",
+"Available balance:":"Solde disponible :",
+"Last request:":"Dernière demande :",
+"Enter the amount you want to withdraw.":"Saisissez le montant à retirer.",
+"That is more than your available balance.":"Ce montant dépasse votre solde disponible.",
+"Could not send your request. Please try again.":"Impossible d’envoyer la demande. Réessayez.",
+"Pending approval":"En attente d’approbation",
+"Withdrawal request sent for approval.":"Demande de retrait envoyée pour approbation."
   };
   var originals = new Map();
 
   function apply(lang) {
+    current = lang;
     var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), node;
     while ((node = walker.nextNode())) {
       if (/^(SCRIPT|STYLE|OPTION)$/.test(node.parentNode.nodeName)) continue;
-      var english = originals.has(node) ? originals.get(node) : node.nodeValue;
+      var last = originals.get(node);
+      // if the page has since written new text here, translate the new text
+      var english = last && (node.nodeValue === last.fr || node.nodeValue === last.en) ? last.en : node.nodeValue;
       var key = english.replace(/\s+/g, ' ').trim();
       if (!FR[key]) continue;
-      originals.set(node, english);
-      node.nodeValue = lang === 'fr'
-        ? english.match(/^\s*/)[0] + FR[key] + english.match(/\s*$/)[0]
-        : english;
+      var french = english.match(/^\s*/)[0] + FR[key] + english.match(/\s*$/)[0];
+      originals.set(node, { en: english, fr: french });
+      var next = lang === 'fr' ? french : english;
+      if (node.nodeValue !== next) node.nodeValue = next;
     }
     document.querySelectorAll('[placeholder]').forEach(function (el) {
       var english = el.getAttribute('data-en') || el.getAttribute('placeholder');
@@ -891,6 +1019,17 @@
     });
     document.documentElement.lang = lang;
   }
+
+  var current = 'en';
+  // translate text that the page adds after loading, such as messages and lists
+  new MutationObserver(function () { if (current === 'fr') apply('fr'); })
+    .observe(document.body, { childList: true, characterData: true, subtree: true });
+  ['alert', 'confirm'].forEach(function (name) {
+    var original = window[name];
+    window[name] = function (text) {
+      return original.call(window, current === 'fr' && FR[text] ? FR[text] : text);
+    };
+  });
 
   var saved = 'en';
   try { saved = localStorage.getItem('vorvenaLang') || 'en'; } catch (e) {}
