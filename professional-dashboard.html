@@ -1434,7 +1434,7 @@
 
         // DATE
         document.getElementById("todayDate").textContent =
-            new Date().toLocaleDateString("en-NG", {
+            new Date().toLocaleDateString(document.documentElement.lang === "fr" || localStorage.getItem("vorvenaLang") === "fr" ? "fr-FR" : "en-NG", {
                 weekday: "long", day: "numeric", month: "long", year: "numeric"
             });
 

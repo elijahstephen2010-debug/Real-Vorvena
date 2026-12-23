@@ -992,7 +992,11 @@
 "That is more than your available balance.":"Ce montant dépasse votre solde disponible.",
 "Could not send your request. Please try again.":"Impossible d’envoyer la demande. Réessayez.",
 "Pending approval":"En attente d’approbation",
-"Withdrawal request sent for approval.":"Demande de retrait envoyée pour approbation."
+"Withdrawal request sent for approval.":"Demande de retrait envoyée pour approbation.",
+"Full-Stack Developer · Mobile app development":"Développeur full-stack · Développement d’application mobile",
+"UI/UX Designer · Business website redesign":"Designer UI/UX · Refonte du site web de l’entreprise",
+"Offers":"Offres",
+"Projects":"Projets"
   };
   var originals = new Map();
 
