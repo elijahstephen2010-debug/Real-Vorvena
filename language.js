@@ -2037,7 +2037,53 @@
 "Flag them and confirm the rules for handling duplicates before removing anything":"Les signaler et confirmer les règles sur les doublons avant de supprimer quoi que ce soit",
 "Silently delete them":"Les supprimer en silence",
 "Enter all of them without comment":"Tous les saisir sans commentaire",
-"Stop work and say nothing":"Arrêter le travail sans rien dire"
+"Stop work and say nothing":"Arrêter le travail sans rien dire",
+"Storage is full. Remove some files and try again.":"Stockage plein. Supprimez des fichiers et réessayez.",
+"Unable to read file.":"Impossible de lire le fichier.",
+"Project not found. Please return to your dashboard.":"Projet introuvable. Retournez à votre tableau de bord.",
+"This project could not be found.":"Ce projet est introuvable.",
+"This project has not been accepted yet.":"Ce projet n’a pas encore été accepté.",
+"Payment has not been confirmed. The project workspace is locked until payment is verified.":"Paiement non confirmé. L’espace projet reste verrouillé jusqu’à sa vérification.",
+"Project active":"Projet actif",
+"No project description has been added.":"Aucune description de projet.",
+"No deadline set":"Aucune échéance définie",
+"Deadline passed":"Échéance dépassée",
+"No activity yet.":"Aucune activité pour l’instant.",
+"Workspace member":"Membre de l’espace",
+"Open navigation":"Ouvrir le menu",
+"No messages yet. Start the conversation.":"Aucun message. Lancez la conversation.",
+"Message attachments must be 1.5 MB or smaller.":"Les pièces jointes ne doivent pas dépasser 1,5 Mo.",
+"Write a message or attach a file first.":"Écrivez un message ou joignez un fichier.",
+"New message":"Nouveau message",
+"Unable to send this message.":"Impossible d’envoyer ce message.",
+"File uploaded":"Fichier importé",
+"Choose at least one file.":"Choisissez au moins un fichier.",
+"No files selected":"Aucun fichier sélectionné",
+"No files found.":"Aucun fichier trouvé.",
+"Download file":"Télécharger le fichier",
+"Enter a milestone title.":"Saisissez un titre de jalon.",
+"Milestone added":"Jalon ajouté",
+"No milestones added yet.":"Aucun jalon ajouté.",
+"Milestone completed":"Jalon terminé",
+"Milestone reopened":"Jalon rouvert",
+"Enter a submission title.":"Saisissez un titre de livraison.",
+"Add a message or attach your completed work.":"Ajoutez un message ou joignez le travail terminé.",
+"Pending review":"En attente d’examen",
+"Work submitted":"Travail remis",
+"Your work has been submitted.":"Votre travail a été remis.",
+"Unable to submit your work.":"Impossible de remettre votre travail.",
+"No work submissions yet.":"Aucun travail remis.",
+"Revision feedback":"Commentaires de révision",
+"Are you sure you want to approve this work? This indicates that you have accepted the submitted deliverables.":"Voulez-vous vraiment approuver ce travail ? Cela signifie que vous acceptez les livrables remis.",
+"Work approved":"Travail approuvé",
+"Work approved. Payout processing will require admin confirmation.":"Travail approuvé. Le versement devra être confirmé par un administrateur.",
+"Explain what needs to be revised:":"Expliquez ce qui doit être revu :",
+"Please provide revision feedback.":"Saisissez vos commentaires de révision.",
+"Revision requested":"Révision demandée",
+"Revision request sent.":"Demande de révision envoyée.",
+"No revision requests yet.":"Aucune demande de révision.",
+"You have no project activity yet.":"Vous n’avez pas encore d’activité.",
+"Showing your latest project activity.":"Voici la dernière activité de votre projet."
   };
   var originals = new Map();
 
@@ -2072,10 +2118,11 @@
   // translate text that the page adds after loading, such as messages and lists
   new MutationObserver(function () { if (current === 'fr') apply('fr'); })
     .observe(document.body, { childList: true, characterData: true, subtree: true });
-  ['alert', 'confirm'].forEach(function (name) {
+  ['alert', 'confirm', 'prompt'].forEach(function (name) {
     var original = window[name];
-    window[name] = function (text) {
-      return original.call(window, current === 'fr' && FR[text] ? FR[text] : text);
+    window[name] = function (text, value) {
+      var shown = current === 'fr' && FR[text] ? FR[text] : text;
+      return name === 'prompt' ? original.call(window, shown, value || '') : original.call(window, shown);
     };
   });
 
