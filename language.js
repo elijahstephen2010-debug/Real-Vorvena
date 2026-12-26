@@ -2105,6 +2105,17 @@
       var next = lang === 'fr' ? french : english;
       if (node.nodeValue !== next) node.nodeValue = next;
     }
+    // country names in the phone selector: change what is shown, not what is saved
+    if (window.Intl && Intl.DisplayNames) {
+      var names = new Intl.DisplayNames([lang], { type: 'region' });
+      document.querySelectorAll('li[data-country-code] .iti__country-name').forEach(function (el) {
+        if (!el.hasAttribute('data-en')) el.setAttribute('data-en', el.textContent);
+        var code = el.closest('li').getAttribute('data-country-code').toUpperCase();
+        var shown = el.getAttribute('data-en');
+        if (lang === 'fr') { try { shown = names.of(code) || shown; } catch (e) {} }
+        if (el.textContent !== shown) el.textContent = shown;
+      });
+    }
     document.querySelectorAll('[placeholder]').forEach(function (el) {
       var english = el.getAttribute('data-en') || el.getAttribute('placeholder');
       if (!FR[english]) return;
